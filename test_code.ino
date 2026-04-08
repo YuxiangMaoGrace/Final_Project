@@ -438,7 +438,7 @@ void loop() {
     writeBothServosUs(servoUs);
   }
 
-  // -------------------------
+  // ------------------------
   // 5) Serial monitor output
   // Print normalized LDR values only
   // -------------------------
