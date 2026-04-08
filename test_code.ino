@@ -8,11 +8,11 @@ const int LDR2_PIN = A1;   // top-right
 const int LDR3_PIN = A2;   // bottom-left
 const int LDR4_PIN = A3;   // bottom-right
 
-const int SERVO1_PIN = 47;
-const int SERVO2_PIN = 46;
+const int SERVO1_PIN = 46;
+const int SERVO2_PIN = 47;
+const int DIR_PIN  = 48;
+const int STEP_PIN = 49;
 
-const int STEP_PIN = 48;
-const int DIR_PIN  = 49;
 
 // =========================
 // Full-step only
